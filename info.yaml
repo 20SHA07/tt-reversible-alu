@@ -1,0 +1,25 @@
+project:
+  title: "Quantum-Inspired 3-Bit Reversible ALU"
+  author: "Shahad Rikas"
+  description: "A reversible-computing-inspired 3-bit logic unit supporting pass, invert, XOR, and swap-style operations using compact digital logic."
+  language: "Verilog"
+  clock_hz: 0
+
+pinout:
+  ui[0]: "A0 - bit 0 of input A"
+  ui[1]: "A1 - bit 1 of input A"
+  ui[2]: "B0 - bit 0 of input B"
+  ui[3]: "B1 - bit 1 of input B"
+  ui[4]: "OP0 - opcode bit 0"
+  ui[5]: "OP1 - opcode bit 1"
+  ui[6]: "Unused"
+  ui[7]: "Unused"
+  uo[0]: "Y0 - result bit 0"
+  uo[1]: "Y1 - result bit 1"
+  uo[2]: "Y2 - result bit 2"
+  uo[3]: "Flag - swap indicator"
+  uo[4]: "0"
+  uo[5]: "0"
+  uo[6]: "0"
+  uo[7]: "0"
+  uio: "Unused"
